@@ -1,0 +1,169 @@
+Copy code
+Html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Roop Beauty Salon</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#fff0f6;
+text-align:center;
+}
+
+header{
+background:#ff2f92;
+color:white;
+padding:25px;
+}
+
+.section{
+padding:40px;
+}
+
+.services{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+width:220px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+background:white;
+width:300px;
+margin:auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+background:#ff2f92;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+footer{
+background:#333;
+color:white;
+padding:20px;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Roop Beauty Salon</h1>
+<p>Modern Beauty & Hair Salon</p>
+</header>
+
+<div class="section">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<img src="haircut.jpg">
+<h3>Hair Cut</h3>
+<p>Professional stylish haircut</p>
+</div>
+
+<div class="card">
+<img src="makeup.jpg">
+<h3>Makeup</h3>
+<p>Party & Bridal makeup</p>
+</div>
+
+<div class="card">
+<img src="facial.jpg">
+<h3>Facial</h3>
+<p>Glow facial & skin care</p>
+</div>
+
+<div class="card">
+<img src="hairstyle.jpg">
+<h3>Hair Styling</h3>
+<p>Modern hair styling</p>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<h2>Price List</h2>
+
+<div class="price">
+
+<p>Hair Cut – ₹150</p>
+<p>Facial – ₹500</p>
+<p>Hair Styling – ₹300</p>
+<p>Party Makeup – ₹1500</p>
+<p>Bridal Makeup – ₹5000</p>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<h2>Book Appointment</h2>
+
+<p>Call or WhatsApp: 7488136735</p>
+
+<a href="https://wa.me/917488136735">
+<button>Book on WhatsApp</button>
+</a>
+
+</div>
+
+
+<div class="section">
+
+<h2>Our Location</h2>
+
+<iframe 
+src="https://maps.google.com/maps?q=beauty%20salon&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="300"
+height="200">
+</iframe>
+
+</div>
+
+
+<footer>
+
+<p>Contact: 7488136735</p>
+<p>Roop Beauty Salon © 2026</p>
+
+</footer>
+
+</body>
+</html>
